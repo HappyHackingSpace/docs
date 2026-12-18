@@ -1,5 +1,7 @@
 # Community Repository Guidelines
 
+English · [Kurmancî](README.kmr.md)
+
 ## Introduction
 
 Welcome to our community's repository guidelines! This document serves as a comprehensive guide for creating well-structured, professional, and contributor-friendly repositories. Whether you're starting a new project or improving an existing one, following these guidelines will help ensure consistency across our community and make it easier for others to understand, use, and contribute to your work.
